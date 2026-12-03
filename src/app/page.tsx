@@ -34,7 +34,7 @@ export default function Home() {
             Get Involved
           </a>
           <a
-            href="https://www.gofundme.com/f/CATCH-inc-holiday-toy-drive"
+            href="https://www.gofundme.com/f/catch-inc-giving-tuesday-campaign?attribution_id=sl:3aae1c82-14b2-4fc0-8858-d37fc3471d90&lang=en_US&ts=1795989125&utm_campaign=man_sharesheet_dash&utm_content=amp30-treatment-3&utm_medium=customer&utm_source=copy_link"
             className="rounded-full px-4 py-2 text-[11px] text-white/90 hover:bg-white/10 sm:px-6 sm:text-sm"
           >
             Donate
