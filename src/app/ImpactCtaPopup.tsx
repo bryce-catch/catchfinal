@@ -53,7 +53,7 @@ export default function ImpactCtaPopup() {
             </p>
             <div className="mt-4 flex flex-wrap gap-3">
               <a
-                href="https://www.gofundme.com/f/CATCH-inc-holiday-toy-drive"
+                href="https://www.gofundme.com/f/catch-inc-giving-tuesday-campaign?attribution_id=sl:3aae1c82-14b2-4fc0-8858-d37fc3471d90&lang=en_US&ts=1795989125&utm_campaign=man_sharesheet_dash&utm_content=amp30-treatment-3&utm_medium=customer&utm_source=copy_link"
                 onClick={close}
                 className="rounded-full bg-[#3AC9C3] px-6 py-2.5 text-sm font-semibold text-white shadow-md transition hover:bg-[#32b2ad]"
               >
