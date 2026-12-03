@@ -14,7 +14,7 @@ export default function Footer() {
           life.
         </p>
         <a
-          href="https://www.gofundme.com/f/CATCH-inc-holiday-toy-drive"
+          href="https://www.gofundme.com/f/catch-inc-giving-tuesday-campaign?attribution_id=sl:3aae1c82-14b2-4fc0-8858-d37fc3471d90&lang=en_US&ts=1795989125&utm_campaign=man_sharesheet_dash&utm_content=amp30-treatment-3&utm_medium=customer&utm_source=copy_link"
           target="_blank"
           rel="noopener noreferrer"
           className="mt-8 inline-flex rounded-full bg-white px-10 py-3 text-sm font-semibold text-[#ff6b4a] shadow-md shadow-black/10 transition hover:bg-[#fff5f1]"
