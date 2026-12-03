@@ -61,7 +61,7 @@ export default function GetInvolvedPage() {
             Get Involved
           </Link>
           <Link
-            href="https://www.gofundme.com/f/CATCH-inc-holiday-toy-drive"
+            href="https://www.gofundme.com/f/catch-inc-giving-tuesday-campaign?attribution_id=sl:3aae1c82-14b2-4fc0-8858-d37fc3471d90&lang=en_US&ts=1795989125&utm_campaign=man_sharesheet_dash&utm_content=amp30-treatment-3&utm_medium=customer&utm_source=copy_link"
             className="rounded-full px-4 py-2 text-[11px] text-white/90 hover:bg-white/10 sm:px-6 sm:text-sm"
           >
             Donate
@@ -174,7 +174,7 @@ export default function GetInvolvedPage() {
               </p>
               <button
                 type="button"
-                onClick={() => (window.location.href = "mailto:social@catch-inc.org?subject=Partnering%20with%20CATCH")}
+                onClick={() => (window.location.href = "mailto:admin@catch-inc.org?subject=Partnering%20with%20CATCH")}
                 className="mt-5 inline-flex rounded-full bg-[#ff6b4a] px-6 py-2.5 text-xs font-semibold text-white shadow-md shadow-[#ff6b4a]/40 transition hover:bg-[#f55c38]"
               >
                 Contact Our Team
@@ -212,7 +212,7 @@ export default function GetInvolvedPage() {
                 disabilities across North Carolina.
               </p>
           <Link
-            href="https://www.gofundme.com/f/CATCH-inc-holiday-toy-drive"
+            href="https://www.gofundme.com/f/catch-inc-giving-tuesday-campaign?attribution_id=sl:3aae1c82-14b2-4fc0-8858-d37fc3471d90&lang=en_US&ts=1795989125&utm_campaign=man_sharesheet_dash&utm_content=amp30-treatment-3&utm_medium=customer&utm_source=copy_link"
                 className="mt-5 inline-flex rounded-full bg-[#ff6b4a] px-6 py-2.5 text-xs font-semibold text-white shadow-md shadow-[#ff6b4a]/40 transition hover:bg-[#f55c38]"
               >
                 Give Today
@@ -242,7 +242,7 @@ export default function GetInvolvedPage() {
             partners. Reach out and we&apos;ll follow up with next steps.
           </p>
           <a
-            href="mailto:social@catch-inc.org"
+            href="mailto:admin@catch-inc.org"
             className="mt-4 inline-block text-sm font-semibold text-[#ffdac4] underline underline-offset-4"
           >
             social@catch-inc.org
